@@ -1,7 +1,10 @@
 User-agent: *
 Allow: /
 
-User-agent: DotBot
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: AhrefsBot
 Disallow: /
 
 User-agent: BLEXBot
@@ -10,7 +13,7 @@ Disallow: /
 User-agent: Rogerbot
 Disallow: /
 
-User-agent: AhrefsBot
+User-agent: DataForSeoBot
 Disallow: /
 
 Sitemap: https://bltex.uz/sitemap.xml
